@@ -1766,3 +1766,7 @@ INFO - 2026-11-29T20:41:11Z - Total size of the download: 10.18 MB.
 2026-11-29T20:41:11+00:00 saved cmems_sst_2026-11-29.nc
 cmems_sst_2026-11-29.nc: 10.68 MB -> 1.54 MB (6.9x smaller, int16 packed)
 2026-11-29T20:41:12+00:00 compressed cmems_sst_2026-11-29.nc
+2026-11-29T23:11:37+00:00 already have cmems_siconc_2026-11-29.nc, skipping
+2026-11-29T23:11:37+00:00 already have cmems_cur_2026-11-29.nc, skipping
+2026-11-29T23:11:37+00:00 already have cmems_wav_2026-11-29.nc, skipping
+2026-11-29T23:11:37+00:00 already have cmems_sst_2026-11-29.nc, skipping
