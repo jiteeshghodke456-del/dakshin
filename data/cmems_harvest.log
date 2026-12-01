@@ -1774,3 +1774,14 @@ cmems_sst_2026-11-29.nc: 10.68 MB -> 1.54 MB (6.9x smaller, int16 packed)
 2026-11-30T02:44:56+00:00 already have cmems_cur_2026-11-29.nc, skipping
 2026-11-30T02:44:56+00:00 already have cmems_wav_2026-11-29.nc, skipping
 2026-11-30T02:44:56+00:00 already have cmems_sst_2026-11-29.nc, skipping
+2026-12-01T02:29:50+00:00 harvesting cycle 2026-11-30
+INFO - 2026-12-01T02:29:53Z - Selected dataset version: "202406"
+INFO - 2026-12-01T02:29:53Z - Selected dataset part: "default"
+INFO - 2026-12-01T02:30:00Z - Total size of the download: 44.73 MB.
+{
+  "file_size": "44.73 MB",
+  "data_transfer_size": "176.10 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-01T02:30:00+00:00 REJECTED cmems_siconc_2026-11-30.nc: 11 daily steps, expected 10. The server is not holding the 2026-11-30 forecast right now. Nothing saved; a later run will retry.
