@@ -1818,3 +1818,59 @@ INFO - 2026-12-02T10:59:24Z - Total size of the download: 44.73 MB.
   "message": "The request was successful."
 }
 2026-12-02T10:59:24+00:00 REJECTED cmems_siconc_2026-12-01.nc: 11 daily steps, expected 10. The server is not holding the 2026-12-01 forecast right now. Nothing saved; a later run will retry.
+2026-12-02T14:28:14+00:00 harvesting cycle 2026-12-02
+INFO - 2026-12-02T14:28:17Z - Selected dataset version: "202406"
+INFO - 2026-12-02T14:28:17Z - Selected dataset part: "default"
+WARNING - 2026-12-02T14:28:17Z - Some of your subset selection [2026-12-02 00:00:00+00:00, 2026-12-12 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-11 00:00:00+00:00]
+INFO - 2026-12-02T14:28:22Z - Total size of the download: 40.66 MB.
+{
+  "file_size": "40.66 MB",
+  "data_transfer_size": "160.09 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-02T14:28:22+00:00 saved cmems_siconc_2026-12-02.nc (10 daily steps)
+cmems_siconc_2026-12-02.nc: 42.62 MB -> 3.80 MB (11.2x smaller, int16 packed)
+2026-12-02T14:28:23+00:00 compressed cmems_siconc_2026-12-02.nc
+INFO - 2026-12-02T14:28:26Z - Selected dataset version: "202406"
+INFO - 2026-12-02T14:28:26Z - Selected dataset part: "default"
+WARNING - 2026-12-02T14:28:26Z - Some of your subset selection [2026-12-02 00:00:00+00:00, 2026-12-12 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-11 00:00:00+00:00]
+WARNING - 2026-12-02T14:28:26Z - Some of your subset selection [0.0, 1.0] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+INFO - 2026-12-02T14:28:30Z - Total size of the download: 20.34 MB.
+{
+  "file_size": "20.34 MB",
+  "data_transfer_size": "160.09 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-02T14:28:30+00:00 saved cmems_cur_2026-12-02.nc (10 daily steps)
+cmems_cur_2026-12-02.nc: 21.33 MB -> 3.93 MB (5.4x smaller, int16 packed)
+2026-12-02T14:28:31+00:00 compressed cmems_cur_2026-12-02.nc
+INFO - 2026-12-02T14:28:33Z - Selected dataset version: "202411"
+INFO - 2026-12-02T14:28:33Z - Selected dataset part: "default"
+  0%|          | [00:00<?]  2%|▏         | [00:02<02:07] 36%|███▌      | [00:02<00:04] 43%|████▎     | [00:03<00:04] 61%|██████    | [00:04<00:02] 73%|███████▎  | [00:04<00:01] 93%|█████████▎| [00:04<00:00]100%|██████████| [00:04<00:00]
+INFO - 2026-12-02T14:28:40Z - Total size of the download: 81.30 MB.
+{
+  "file_size": "81.30 MB",
+  "data_transfer_size": "1280.70 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+reduced cmems_wav_2026-12-02.nc: 10 days
+2026-12-02T14:28:42+00:00 saved cmems_wav_2026-12-02.nc (10 daily steps)
+cmems_wav_2026-12-02.nc: 2.77 MB -> 2.17 MB (1.3x smaller, int16 packed)
+2026-12-02T14:28:42+00:00 compressed cmems_wav_2026-12-02.nc
+INFO - 2026-12-02T14:28:45Z - Selected dataset version: "202406"
+INFO - 2026-12-02T14:28:45Z - Selected dataset part: "default"
+WARNING - 2026-12-02T14:28:45Z - Some of your subset selection [2026-12-02 00:00:00+00:00, 2026-12-12 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-11 00:00:00+00:00]
+WARNING - 2026-12-02T14:28:45Z - Some of your subset selection [0.0, 1.0] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+INFO - 2026-12-02T14:28:49Z - Total size of the download: 10.18 MB.
+{
+  "file_size": "10.18 MB",
+  "data_transfer_size": "80.04 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-02T14:28:49+00:00 saved cmems_sst_2026-12-02.nc
+cmems_sst_2026-12-02.nc: 10.68 MB -> 1.56 MB (6.8x smaller, int16 packed)
+2026-12-02T14:28:50+00:00 compressed cmems_sst_2026-12-02.nc
