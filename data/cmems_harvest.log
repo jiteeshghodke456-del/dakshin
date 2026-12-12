@@ -2386,3 +2386,14 @@ INFO - 2026-12-12T08:49:08Z - Total size of the download: 44.73 MB.
   "message": "The request was successful."
 }
 2026-12-12T08:49:09+00:00 REJECTED cmems_siconc_2026-12-11.nc: 11 daily steps, expected 10. The server is not holding the 2026-12-11 forecast right now. Nothing saved; a later run will retry.
+2026-12-12T11:13:18+00:00 harvesting cycle 2026-12-11
+INFO - 2026-12-12T11:13:22Z - Selected dataset version: "202406"
+INFO - 2026-12-12T11:13:22Z - Selected dataset part: "default"
+INFO - 2026-12-12T11:13:28Z - Total size of the download: 44.73 MB.
+{
+  "file_size": "44.73 MB",
+  "data_transfer_size": "176.10 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-12T11:13:29+00:00 REJECTED cmems_siconc_2026-12-11.nc: 11 daily steps, expected 10. The server is not holding the 2026-12-11 forecast right now. Nothing saved; a later run will retry.
