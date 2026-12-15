@@ -2474,3 +2474,60 @@ INFO - 2026-12-15T10:08:56Z - Total size of the download: 44.73 MB.
   "message": "The request was successful."
 }
 2026-12-15T10:08:56+00:00 REJECTED cmems_siconc_2026-12-14.nc: 11 daily steps, expected 10. The server is not holding the 2026-12-14 forecast right now. Nothing saved; a later run will retry.
+2026-12-15T13:20:51+00:00 harvesting cycle 2026-12-15
+INFO - 2026-12-15T13:20:54Z - Selected dataset version: "202406"
+INFO - 2026-12-15T13:20:54Z - Selected dataset part: "default"
+WARNING - 2026-12-15T13:20:54Z - Some of your subset selection [2026-12-15 00:00:00+00:00, 2026-12-25 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-24 00:00:00+00:00]
+INFO - 2026-12-15T13:21:00Z - Total size of the download: 40.66 MB.
+{
+  "file_size": "40.66 MB",
+  "data_transfer_size": "160.09 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-15T13:21:00+00:00 saved cmems_siconc_2026-12-15.nc (10 daily steps)
+cmems_siconc_2026-12-15.nc: 42.62 MB -> 1.70 MB (25.1x smaller, int16 packed)
+2026-12-15T13:21:01+00:00 compressed cmems_siconc_2026-12-15.nc
+INFO - 2026-12-15T13:21:04Z - Selected dataset version: "202406"
+INFO - 2026-12-15T13:21:04Z - Selected dataset part: "default"
+WARNING - 2026-12-15T13:21:04Z - Some of your subset selection [2026-12-15 00:00:00+00:00, 2026-12-25 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-24 00:00:00+00:00]
+WARNING - 2026-12-15T13:21:04Z - Some of your subset selection [0.0, 1.0] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+INFO - 2026-12-15T13:21:10Z - Total size of the download: 20.34 MB.
+{
+  "file_size": "20.34 MB",
+  "data_transfer_size": "160.09 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-15T13:21:10+00:00 saved cmems_cur_2026-12-15.nc (10 daily steps)
+cmems_cur_2026-12-15.nc: 21.33 MB -> 4.00 MB (5.3x smaller, int16 packed)
+2026-12-15T13:21:10+00:00 compressed cmems_cur_2026-12-15.nc
+INFO - 2026-12-15T13:21:14Z - Selected dataset version: "202411"
+INFO - 2026-12-15T13:21:14Z - Selected dataset part: "default"
+WARNING - 2026-12-15T13:21:14Z - The dataset cmems_mod_glo_wav_anfc_0.083deg_PT3H-i, version '202411', part 'default' is currently being updated. Data after 2026-12-14T00:00:00.000Z may not be up to date.
+  0%|          | [00:00<?]  2%|▏         | [00:02<02:39] 23%|██▎       | [00:03<00:09] 43%|████▎     | [00:04<00:04] 52%|█████▏    | [00:05<00:04] 73%|███████▎  | [00:06<00:01] 86%|████████▌ | [00:06<00:00] 93%|█████████▎| [00:06<00:00]100%|██████████| [00:06<00:00]
+INFO - 2026-12-15T13:21:23Z - Total size of the download: 81.30 MB.
+{
+  "file_size": "81.30 MB",
+  "data_transfer_size": "1280.70 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+reduced cmems_wav_2026-12-15.nc: 10 days
+2026-12-15T13:21:25+00:00 saved cmems_wav_2026-12-15.nc (10 daily steps)
+cmems_wav_2026-12-15.nc: 3.51 MB -> 2.78 MB (1.3x smaller, int16 packed)
+2026-12-15T13:21:25+00:00 compressed cmems_wav_2026-12-15.nc
+INFO - 2026-12-15T13:21:29Z - Selected dataset version: "202406"
+INFO - 2026-12-15T13:21:29Z - Selected dataset part: "default"
+WARNING - 2026-12-15T13:21:29Z - Some of your subset selection [2026-12-15 00:00:00+00:00, 2026-12-25 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2022-06-01 00:00:00+00:00, 2026-12-24 00:00:00+00:00]
+WARNING - 2026-12-15T13:21:29Z - Some of your subset selection [0.0, 1.0] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+INFO - 2026-12-15T13:21:34Z - Total size of the download: 10.18 MB.
+{
+  "file_size": "10.18 MB",
+  "data_transfer_size": "80.04 MB",
+  "status": "000",
+  "message": "The request was successful."
+}
+2026-12-15T13:21:34+00:00 saved cmems_sst_2026-12-15.nc
+cmems_sst_2026-12-15.nc: 10.68 MB -> 1.71 MB (6.2x smaller, int16 packed)
+2026-12-15T13:21:34+00:00 compressed cmems_sst_2026-12-15.nc
