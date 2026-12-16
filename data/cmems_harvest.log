@@ -2535,3 +2535,7 @@ cmems_sst_2026-12-15.nc: 10.68 MB -> 1.71 MB (6.2x smaller, int16 packed)
 2026-12-15T15:28:31+00:00 already have cmems_cur_2026-12-15.nc, skipping
 2026-12-15T15:28:31+00:00 already have cmems_wav_2026-12-15.nc, skipping
 2026-12-15T15:28:31+00:00 already have cmems_sst_2026-12-15.nc, skipping
+2026-12-16T05:59:46+00:00 already have cmems_siconc_2026-12-15.nc, skipping
+2026-12-16T05:59:46+00:00 already have cmems_cur_2026-12-15.nc, skipping
+2026-12-16T05:59:46+00:00 already have cmems_wav_2026-12-15.nc, skipping
+2026-12-16T05:59:46+00:00 already have cmems_sst_2026-12-15.nc, skipping
